@@ -2,6 +2,13 @@
 
 <p align='center'>Bring DroneSense Drone Locations into the TAK System</p>
 
+## Setup
+
+1. Log into the DroneSense web viewer, select the admin tool, and open the 'integrations' tab.
+2. Select the 'API Keys' option, and create a new API key. Set a name and expiration date, and enable the integration, video, and allow all missions. Then provide the key to your CloudTAK administrator to set up the integation.<img width="1935" height="956" alt="DroneSense Settings" src="https://github.com/user-attachments/assets/0d6d8b22-9346-45c6-8b6c-4b9b23a9d3ac" />
+
+3. A partner key is also required, which is used by all integrations with a particular CloudTAK instance. For Colorado a partner key has already been generated, for other TAK programs this is only required when the first integration with a program is made, subsequent integrations can reuse the key.
+
 ## Development
 
 DFPC provided Lambda ETLs are currently all written in [NodeJS](https://nodejs.org/en) through the use of a AWS Lambda optimized
