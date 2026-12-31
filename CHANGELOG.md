@@ -12,6 +12,10 @@
 
 ### Pending Release
 
+### v2.19.0 - 2026-12-31
+
+- :bug: The feature height was the altitude above ground - it is now `altitudeMsl` converted to the height above the WGS84 ellipsoid that CoT expects
+
 ### v2.18.0 - 2026-12-25
 
 - :arrow_up: Update `@tak-ps/node-safeurl` to v1.11.0 - guards the connect address against DNS rebinding and drops credential headers on a cross-origin redirect

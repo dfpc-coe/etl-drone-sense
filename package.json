@@ -23,6 +23,7 @@
     "dependencies": {
         "@sinclair/typebox": "^0.34.52",
         "@tak-ps/etl": "^11.5.1",
+        "@tak-ps/node-cot": "^14.71.0",
         "@turf/bearing": "^7.4.0",
         "@turf/distance": "^7.4.0"
     }

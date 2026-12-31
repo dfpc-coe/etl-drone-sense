@@ -1,5 +1,6 @@
 import { Static, Type, TSchema } from '@sinclair/typebox';
 import { Feature } from '@tak-ps/node-cot';
+import { mslToHae } from '@tak-ps/node-cot/geoid';
 import ETL, { Event, SchemaType, handler as internal, local, DataFlowType, InvocationType } from '@tak-ps/etl';
 import { fetch } from '@tak-ps/etl';
 import { bearing } from '@turf/bearing';
@@ -101,7 +102,7 @@ export default class Task extends ETL {
                 },
                 geometry: {
                     type: 'Point',
-                    coordinates: [ record.longitude, record.latitude, record.altitudeAgl ]
+                    coordinates: [ record.longitude, record.latitude, mslToHae(record.longitude, record.latitude, record.altitudeMsl) ]
                 }
             };
 
